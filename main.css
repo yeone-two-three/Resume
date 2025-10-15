@@ -1,0 +1,182 @@
+
+
+:root {
+    --bg: rgb(233, 217, 221);
+    --panel: rgb(236, 192, 200); /*카드와 사이드 배경*/
+    --ring: rgb(245, 236, 236); /*경계선*/
+    --fg:rgb(250, 247, 247); /*본문 글자*/
+    --sub: rgb(128, 96, 110); /*보조 글자*/
+    --ts: purple; /*연한 글자*/
+    --bar: rgb(158, 122, 131); /*스킬 바 배경색*/
+    --percent: white; /*스킬바 퍼센트*/
+}
+
+body.dark
+{
+     --bg: rgb(165, 130, 137);
+    --panel: rgb(218, 187, 195); /*카드와 사이드 배경*/
+    --ring: rgb(245, 236, 236); /*경계선*/
+    --fg:rgb(250, 247, 247); /*본문 글자*/
+    --sub: rgb(115, 79, 95); /*보조 글자*/
+    --ts: purple; /*연한 글자*/
+    --bar: rgb(115, 79, 95); /*스킬 바 배경색*/
+    --percent: white; /*스킬바 퍼센트*/
+}
+
+
+body {
+    background-color: var(--bg);
+    color: var(--fg);
+}
+
+a {
+    color: var(--sub);
+    text-decoration: none;
+}
+
+.sidebar {
+    background: var(--panel);
+    border: 3px solid var(--ring);
+    border-radius: 10px;
+    position: relative;
+}
+
+.wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.side-section {
+    margin: 20px;
+}
+
+.side-section h3 {
+    color: var(--sub);
+}
+
+main 
+{
+    display: grid;
+    gap: 20px;
+}
+
+section 
+{
+    background: var(--panel);
+    border: 3px solid var(--ring);
+    border-radius: 10px;
+    position: relative;
+}
+
+.skill
+{
+    margin: 10px;
+}
+
+.skill label
+{
+    font-family:;
+}
+
+.bar
+{
+    height: 20px;
+    background-color: var(--bar);
+    border-radius: 20px;
+}
+
+.bar > i
+{
+    background-color: var(--percent);
+    height: 100%;
+    display: block;
+    width: var(--val);
+    border-radius: 10px;
+
+}
+
+@media (min-width: 880px)
+{
+    .wrap{
+        grid-template-columns: 320px 1fr;
+        align-items: start;
+    }
+}
+
+
+#about,#timeline
+{
+   padding:20px;
+}
+
+footer
+{
+    margin:20px;
+    font-size: 13px;
+}
+
+#about p
+{
+    margin:20px;
+    color:var(--sub)
+}
+
+h1
+{
+ margin:10px;
+ font-size: 30px;
+}
+
+h2
+{
+    font-size: 15px;
+    margin:10px;
+
+}
+
+button
+{
+    background-color: var(--panel);
+    border-radius: 30%;
+    border-style: none;
+}
+
+h4
+{
+    font-size:16px;
+    margin-top: 5px;
+   
+
+
+}
+
+#timeline div
+{
+    font-size: 20px;
+    font-weight: bold;
+    color:var(--sub)
+
+}
+
+#timeline p
+{
+    font-size:13px;
+    
+   
+}
+
+#nextstep div
+{
+    margin-left: 10px;
+    padding-bottom:8px;
+}
+
+
+
+#nextstep
+{
+    padding:10px;
+}

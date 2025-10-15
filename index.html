@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="main.css">
+
+    
+</head>
+<body>
+    <!--왼쪽 고정-->
+    <div class="wrap">
+        <aside class="sidebar">
+
+            <button class="mode-toggle" id="modeToggle" aria-label="모드 전환">🌙</button>
+
+            <img>
+            <h1>Kwon yewon</h1>
+            <h2>All my portfolios</h2>
+            
+            <div class="side-section"> <h3>Contact</h3>
+                <div>
+                    <div>
+                    E-mail: <a>yewon.072307@gmail.com</a>
+                    </div>
+                
+                    <div>
+                    Portfolio: <a>https://yewon072307.wixstudio.com/my-site</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="side-section"> 
+                <h3>Skills</h3>
+                <div class="skill">
+                    <label>Writing</label>
+                    <div class="bar"><i style="--val:80%"></i></div>
+                </div>
+                <div class="skill">
+
+                    <label>Affinity Designer</label>
+                    <div class="bar"><i style="--val:70%"></i></div>
+                
+                </div>
+
+                <div class="skill">
+                    <label>Affinity Photo</label>
+                    <div class="bar"><i style="--val:70%"></i></div>
+                </div>
+
+                   <div class="skill">
+                    <label>Procreate</label>
+                    <div class="bar"><i style="--val:60%"></i></div>
+                </div>
+
+                <div class="skill">
+                    <label>HTML</label>
+                    <div class="bar"><i style="--val:50%"></i></div>
+                </div>
+
+            </div>
+
+            <div class="side-section"> <h3>Link</h3>
+                <div>
+                    <a>About</a><br>
+                    <a>Timeline</a>
+                </div>
+            </div>
+
+            <footer>
+            <p> 2025 Kwon yewon. All right reserved</p>
+            </footer>
+        </aside>
+
+    <!-- 오른쪽 고정-->
+    <main>
+        <section id="about">
+            <h1>Introduction</h1>
+            <p>Hello! This is my portfolio<br>I am currently 18 years old and a college student.
+            I am majoring in design and computer engineering. <br>This page is going to be fuller in the future✨</p>
+        </section>
+
+
+       
+        <section id="timeline">
+            <h1>Timeline</h1>
+
+            <p>2023.9.12</p>
+            <div>high school dropout</div>
+            <h4>drop out of school after the first semester of a first year of high school</h4>
+        
+            <p>2024.8.8</p>
+            <div>Passing the GED</div>
+            <h4>pass a high school qualification examination</h4>
+        
+            <p>2024.11.16</p>
+            <div>Korea's Youth Press Awards</div>
+            <h4>win the Korea Youth Press Awards</h4>
+
+            <p>2024.11.26</p>
+            <div>First Picture Book Published</div>
+            <h4>to conceive and publish an article and picture of the first picture book, 'Why Did Cats Hate Water?'</h4>
+        
+            <p>2024.12.6</p>
+            <div> economic columnist</div>
+            <h4>establish oneself as a columnist specializing in economics</h4>
+
+             <p>2025.3.3</p>
+            <div>aerly admission to a university</div>
+            <h4>enter the design department</h4>
+
+            <p>2025.8.1</p>
+            <div>Fourth-Year Columnist</div>
+            <h4>This year, I was becomes a fourth-year columnist</h4>
+
+            <p>2025.9.1</p>
+            <div>Start double major</div>
+            <h4>double majoring in Computer engineering</h4>
+
+
+        </section>
+    
+
+       <div> <section id="nextstep">
+
+        <h1>Next step</h1>
+                <div>
+                    <div>
+                    <a>· an early graduation from college </a>
+                    </div>
+                
+                    <div>
+                    <a>· Along with my double major, I plan to minor in Economics</a>
+                    </div>
+
+                    <div>
+                    <a>· Entrance to the Graduate School of Engineering </a>
+                    </div>
+                </div>
+            </div>
+
+       </div>
+
+
+        </section>
+    </main> 
+    </div> 
+
+    <script>
+    const toggleBtn=document.getElementById ("modeToggle");
+    toggleBtn.addEventListener("click", () => {
+    console.log ('click');
+    document.body.classList. toggle("dark");
+    if (document.body.classList.contains ("dark")) {toggleBtn.textContent="🌙"}
+    else {toggleBtn.textContent="☀️"}
+    })
+
+    </script>
+
+</body>
+</html>
